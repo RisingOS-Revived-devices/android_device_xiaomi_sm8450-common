@@ -276,6 +276,8 @@ log.tag.SatelliteController=S
 log.tag.ContextImpl=S
 log.tag.libbinder.ServiceManagerCppClient=S
 log.tag.libbinder.BackendUnifiedServiceManager=S
+persist.log.tag.QC2Buf=W
+persist.log.tag.QC2V4l2Codec=E
 persist.vendor.sensors.debug.hal=0
 
 # DexOPT Optimizer
