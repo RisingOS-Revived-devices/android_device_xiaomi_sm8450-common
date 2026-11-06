@@ -200,7 +200,8 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml \
     $(DOLBY_VINTF_MATRIX_FILES) \
     hardware/xiaomi/vintf/xiaomi_framework_compatibility_matrix.xml \
-    $(COMMON_PATH)/vintf/device_framework_matrix.xml
+    $(COMMON_PATH)/vintf/device_framework_matrix.xml \
+    $(COMMON_PATH)/duck-rkp/compatibility_matrix.xml
 
 DEVICE_FRAMEWORK_MANIFEST_FILE := $(COMMON_PATH)/vintf/framework_manifest.xml
 
