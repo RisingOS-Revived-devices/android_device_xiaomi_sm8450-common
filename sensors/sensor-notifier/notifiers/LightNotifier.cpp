@@ -87,9 +87,12 @@ void LightNotifier::notify() {
     float value;
 
     while (mActive) {
-        int rc = poll(&dispEventPoll, 1, -1);
+        int rc = poll(&dispEventPoll, 1, 500);
         if (rc < 0) {
             LOG(ERROR) << "failed to poll " << kDispFeatureDevice << ", err: " << rc;
+            continue;
+        }
+        if (rc == 0) {
             continue;
         }
 
