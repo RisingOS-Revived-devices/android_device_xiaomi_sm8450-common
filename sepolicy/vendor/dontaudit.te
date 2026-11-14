@@ -33,3 +33,6 @@ dontaudit vendor_qcc_trd_2 vendor_qtrsdkservice_service:service_manager add;
 
 # persist.vendor.camera.{logLevel,logInfoMask,sensor} in vendor.prop are read by nothing in this vendor
 dontaudit vendor_init vendor_camera_prop:property_service set;
+
+# The audio HAL probes /sys/kernel/debug (an empty sysfs directory when debugfs is not mounted)
+dontaudit hal_audio_default sysfs:dir read;
