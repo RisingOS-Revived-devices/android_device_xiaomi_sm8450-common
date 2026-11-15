@@ -82,7 +82,7 @@ void LightNotifier::notify() {
             .events = POLLIN,
     };
 
-    _oem_msg msg;
+    _oem_msg msg{};
     notify_t notifyType;
     float value;
 
