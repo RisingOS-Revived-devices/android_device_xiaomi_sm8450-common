@@ -247,6 +247,10 @@ on property:sys.boot_completed=1
     write /dev/cpuctl/nnapi-hal/cpu.uclamp.min 2
     write /dev/cpuctl/nnapi-hal/cpu.uclamp.latency_sensitive 0
 
+    # Allow camera HAL to boost camera-daemon CPU shares
+    chown cameraserver camera /dev/cpuctl/camera-daemon/cpu.shares
+    chmod 0664 /dev/cpuctl/camera-daemon/cpu.shares
+
     # Enable suspend to RAM
     write /sys/power/mem_sleep "deep"
 
