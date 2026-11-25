@@ -192,7 +192,10 @@ private fun PerAppScreen(
 ) {
     val context = LocalContext.current
     val apps by produceState<List<LaunchableApp>?>(null) {
-        value = withContext(Dispatchers.IO) { loadLaunchableApps(context) }
+        // Apps with a saved choice first; the sort is stable, so each group stays alphabetical.
+        value = withContext(Dispatchers.IO) {
+            loadLaunchableApps(context).sortedBy { store.read(it.packageName) == 0 }
+        }
     }
     var query by rememberSaveable { mutableStateOf("") }
     // Local copy so a choice shows immediately; the store stays the source of truth.
