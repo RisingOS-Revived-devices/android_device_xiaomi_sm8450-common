@@ -947,7 +947,7 @@ vendor/firmware/a730_sqe.fw|920d6db39c8852be3a898d782b58378a39629ec6
 vendor/firmware/gmu_gen70000.bin|1ac8d9dd3d405f84c915a4562ff72d244e10bcbd
 
 # Graphics (Vulkan) - 863.1 from RayBan Meta, BV waits patched out by extract-files.py
-vendor/lib64/hw/vulkan.adreno.so|83ae766b143a90f29b33424a020867865e539eac|86f7b3aa2e638a6e43a2e4f090c583f1c2782067
+vendor/lib64/hw/vulkan.adreno.so|83ae766b143a90f29b33424a020867865e539eac|39a8a9410fbcf6b688b69184e0605be390f12d02
 
 # Media - from PDX257 ELBE-1.1.0-REL-260522-1202
 system_ext/lib64/libmmosal.so|d084d8dd2c1727f3c528949ac8cdc4520b39f437

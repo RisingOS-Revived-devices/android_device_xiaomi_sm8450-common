@@ -139,6 +139,18 @@ blob_fixups: blob_fixups_user_type = {
         .binary_regex_replace( # BV CP_WAIT_TIMESTAMP onchip 3 -> CP_NOP
               b'\x03\x80\x94\x70\x12\x00\x00\x00\x03\x00\x00\x00\x00\x00\x00\x00',
               b'\x03\x80\x10\x70\x12\x00\x00\x00\x03\x00\x00\x00\x00\x00\x00\x00',
+        )
+        .binary_regex_replace( # A730 rev 0x0a: keep Vulkan 1.4 API bit (~0x14 -> ~0x04)
+              b'\xc1\xcb\xff\x54\x62\xf2\x45\xb9\x83\x02\x80\x12',
+              b'\xc1\xcb\xff\x54\x62\xf2\x45\xb9\x83\x00\x80\x12',
+        )
+        .binary_regex_replace( # A730 rev 0x14: keep Vulkan 1.4 API bit
+              b'\x65\xf2\x45\xb9\x03\xe4\x00\x6f\x81\x02\x80\x12',
+              b'\x65\xf2\x45\xb9\x03\xe4\x00\x6f\x81\x00\x80\x12',
+        )
+        .binary_regex_replace( # A730 rev 0x1e: keep Vulkan 1.4 API bit
+              b'\x67\xf2\x45\xb9\x04\xe4\x00\x6f\x8b\x02\x80\x12',
+              b'\x67\xf2\x45\xb9\x04\xe4\x00\x6f\x8b\x00\x80\x12',
         ),
     'vendor/lib64/libcamximageformatutils.so': blob_fixup()
         .replace_needed('android.hardware.graphics.allocator-V1-ndk.so', 'android.hardware.graphics.allocator-V2-ndk.so'),
