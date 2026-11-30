@@ -85,15 +85,9 @@ void NonUiNotifier::notify() {
         pollfds[i].events = POLLPRI;
     }
 
-    while (mActive) {
-        int rc = poll(pollfds, paths.size(), -1);
-        if (rc < 0) {
-            LOG(ERROR) << "failed to poll, err: " << rc;
-            continue;
-        }
-
-        // Read every node: an unread sysfs node keeps poll() returning at once,
-        // which turns this into a busy loop that floods the sensor HAL.
+    // Read every node: an unread sysfs node keeps poll() returning at once,
+    // which turns this into a busy loop that floods the sensor HAL.
+    auto syncState = [&]() {
         bool enabled = false;
         for (size_t i = 0; i < paths.size(); ++i) {
             enabled |= readBool(pollfds[i].fd);
@@ -109,5 +103,19 @@ void NonUiNotifier::notify() {
                 LOG(DEBUG) << "failed to disable sensor";
             }
         }
+    };
+
+    // Sync once before polling: sysfs poll() only wakes on a change, so the
+    // gesture state set before boot would otherwise never reach the sensor.
+    syncState();
+
+    while (mActive) {
+        int rc = poll(pollfds, paths.size(), -1);
+        if (rc < 0) {
+            LOG(ERROR) << "failed to poll, err: " << rc;
+            continue;
+        }
+
+        syncState();
     }
 }
