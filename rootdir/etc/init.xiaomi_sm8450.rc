@@ -92,6 +92,10 @@ on boot
     chown system system /sys/class/qcom-battery/reverse_chg_mode
     chmod 0664 /sys/class/qcom-battery/reverse_chg_mode
 
+    # Charging control (Lineage health HAL): a class attribute, so ueventd can't set it
+    chown system system /sys/class/qcom-battery/charging_enabled
+    chmod 0660 /sys/class/qcom-battery/charging_enabled
+
     # Torch strength: the camera service retargets the torch current in mA
     chown system camera /sys/class/leds/led:torch_0/brightness
     chmod 0664 /sys/class/leds/led:torch_0/brightness
