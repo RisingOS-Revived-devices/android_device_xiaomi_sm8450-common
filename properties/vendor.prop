@@ -127,8 +127,10 @@ vendor.gatekeeper.disable_spu=true
 # Graphics
 graphics.gpu.profiler.support=true
 debug.egl.hw=0
+debug.hwui.use_hint_manager=true
 debug.sf.auto_latch_unsignaled=0
 debug.sf.disable_client_composition_cache=0
+debug.sf.enable_adpf_cpu_hint=true
 debug.sf.enable_transaction_tracing=false
 debug.sf.early.app.duration.120=11666666
 debug.sf.early.app.duration.144=10111110
