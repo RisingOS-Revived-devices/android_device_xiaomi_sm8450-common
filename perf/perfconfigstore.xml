@@ -5,6 +5,6 @@
 -->
 <PerfConfigsStore>
     <PerfConfigs>
-        <Prop Name="vendor.perf.fps_switch_hyst_time_secs" Value="10" />
+        <Prop Name="vendor.perf.fps_switch_hyst_time_secs" Value="3" />
     </PerfConfigs>
 </PerfConfigsStore>

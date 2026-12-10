@@ -76,8 +76,8 @@ echo 1 > /sys/devices/system/cpu/cpu4/core_ctl/enable
 echo 1 > /sys/devices/system/cpu/cpu7/core_ctl/enable
 
 # Setting b.L scheduler parameters
-echo 95 95 > /proc/sys/walt/sched_upmigrate
-echo 85 85 > /proc/sys/walt/sched_downmigrate
+echo 85 95 > /proc/sys/walt/sched_upmigrate
+echo 75 85 > /proc/sys/walt/sched_downmigrate
 echo 100 > /proc/sys/walt/sched_group_upmigrate
 echo 85 > /proc/sys/walt/sched_group_downmigrate
 echo 1 > /proc/sys/walt/sched_walt_rotate_big_tasks
@@ -118,7 +118,7 @@ echo 1 > /sys/devices/system/cpu/cpufreq/policy0/walt/pl
 
 # configure input boost settings
 echo 1324800 0 0 0 1209600 0 0 0 > /proc/sys/walt/input_boost/input_boost_freq
-echo 350 > /proc/sys/walt/input_boost/input_boost_ms
+echo 175 > /proc/sys/walt/input_boost/input_boost_ms
 
 # configure powerkey wakeup boost
 echo 1785600 0 0 0 2169600 0 0 2419200 > /proc/sys/walt/input_boost/powerkey_input_boost_freq

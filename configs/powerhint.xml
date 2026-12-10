@@ -37,9 +37,15 @@
             Resources="" />
 
         <!--sustained performance-->
+        <!-- Prime CPU - Cluster min freq uncapped, max freq ~1.70 GHz -->
+        <!-- B CPU - Cluster min freq uncapped, max freq ~1.80 GHz -->
+        <!-- L CPU - Cluster min freq uncapped, max freq ~1.40 GHz -->
+        <!-- GPU - min freq 315 MHz, max freq 540 MHz, GPUBW uncapped -->
         <Config
-            Id="0x00001206" Enable="true" Target="taro"
-            Resources=""/>
+            Id="0x00001206" Enable="true" Timeout="0" Target="taro"
+            Resources="0x40800200, 0x0, 0x40800000, 0x0, 0x40800100, 0x0, 0x40804200, 0x6A4,
+            0x40804000, 0x70C, 0x40804100, 0x578, 0x4280C000, 0x13B, 0x42810000, 0x21C,
+            0x42814000, 0x0"/>
         <!--vr mode-->
         <Config
             Id="0x00001207" Enable="true" Target="taro"
@@ -397,21 +403,10 @@
             0x40C44000, 0x7, 0x40C3C000, 0xF8"/>
 
          <!-- camera close tunings-->
-         <!-- MPCTLV3_ALL_CPUS_PWR_CLPS_DIS+1, (0x40400000+1),0x1 -->
-         <!-- MPCTLV3_SCHED_BOOST, 0x1 -->
-         <!-- MPCTLV3_MAX_FREQ_CLUSTER_BIG_CORE_0, 0xFFF -->
-         <!-- MPCTLV3_MIN_FREQ_CLUSTER_BIG_CORE_0, 0xFFF -->
-         <!-- MPCTLV3_MAX_FREQ_CLUSTER_LITTLE_CORE_0, 0xFFF -->
-         <!-- MPCTLV3_MIN_FREQ_CLUSTER_LITTLE_CORE_0, 0xFFF -->
-         <!-- MPCTLV3_MIN_FREQ_CLUSTER_PLUS_CORE_0, 0xFFF -->
-         <!-- MPCTLV3_MAX_FREQ_CLUSTER_PLUS_CORE_0, 0xFFF -->
-         <!-- MPCTLV3_SCHED_CPUSET_SYSTEM_BACKGROUND, 0x7 -->
-         <!-- MPCTLV3_SCHED_CPUSET_TOP_APP,           0xF8 -->
+         <!-- Silver cluster min freq ~1.13 GHz, Gold cluster min freq ~1.36 GHz -->
          <Config
             Id="0x00001338" Type="0" Enable="true" Timeout="0" Target="taro"
-            Resources="0x40400001, 0x1, 0x40C00000, 0x1, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
-            0x40804100, 0XFFF, 0x40800100, 0XFFF, 0x40800200, 0XFFF, 0x40804200, 0XFFF,
-            0x40C44000, 0x7, 0x40C3C000, 0xF8"/>
+            Resources="0x40800100, 0x46C, 0x40800000, 0x553"/>
 
          <!-- camera snapshot tunings-->
          <!-- MPCTLV3_ALL_CPUS_PWR_CLPS_DIS + 1       (0x40400000 + 1),0x1-->
