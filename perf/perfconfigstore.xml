@@ -6,5 +6,6 @@
 <PerfConfigsStore>
     <PerfConfigs>
         <Prop Name="vendor.perf.fps_switch_hyst_time_secs" Value="3" />
+        <Prop Name="vendor.perf.expensive_rendering" Value="1" />
     </PerfConfigs>
 </PerfConfigsStore>

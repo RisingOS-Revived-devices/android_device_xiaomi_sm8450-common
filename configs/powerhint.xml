@@ -31,6 +31,18 @@
 -->
 <HintConfigs>
     <Powerhint>
+        <!-- Expensive Rendering -->
+        <!-- GPU - min pwrlevel 5 (freq 545 MHz) -->
+        <Config
+            Id="0x000010A5" Enable="true" Timeout="0" Target="taro"
+            Resources="0x42804000, 5"/>
+        <Config
+            Id="0x000010A5" Enable="true" Timeout="0" Target="cape"
+            Resources="0x42804000, 5"/>
+        <Config
+            Id="0x000010A5" Enable="true" Timeout="0" Target="ukee"
+            Resources="0x42804000, 5"/>
+
         <!--video encode 30 fps-->
         <Config
             Id="0x00001203" Enable="true" Target="taro"
