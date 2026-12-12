@@ -41,7 +41,6 @@ glink_pkt.ko
 glink_probe.ko
 governor_gpubw_mon.ko
 governor_msm_adreno_tz.ko
-adreno_idler.ko
 gplaf_scmi.ko
 gplaf_vendor.ko
 gpr_dlkm.ko
