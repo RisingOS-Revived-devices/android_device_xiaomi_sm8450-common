@@ -210,6 +210,16 @@ class XiaomiSm8450UdfpsHandler : public UdfpsHandler {
 
     void onAuthenticationFailed() { onFingerUp(); }
 
+    void cancel() {
+        LOG(DEBUG) << __func__;
+        // The framework drops onPointerUp once the client is gone, so a
+        // finger that was down when the operation got cancelled (screen off,
+        // face unlock, keyguard dismissed) never reaches onFingerUp() and the
+        // display driver keeps the local HBM target, re-applying it on every
+        // screen on.
+        onFingerUp();
+    }
+
   private:
     fingerprint_device_t* mDevice;
     android::base::unique_fd disp_fd_;
