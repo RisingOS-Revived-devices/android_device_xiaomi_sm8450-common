@@ -23,6 +23,7 @@ persist.sys.parts.gpu.min_frequency              u:object_r:exported_system_prop
 persist.sys.parts.gpu.max_frequency              u:object_r:exported_system_prop:s0
 persist.sys.parts.gpu.min_clock                  u:object_r:exported_system_prop:s0
 persist.sys.parts.gpu.max_clock                  u:object_r:exported_system_prop:s0
+persist.sys.parts.net.tcp_congestion             u:object_r:exported_system_prop:s0
 persist.sys.parts.cpu.little.min_frequency       u:object_r:exported_system_prop:s0
 persist.sys.parts.cpu.little.max_frequency       u:object_r:exported_system_prop:s0
 persist.sys.parts.cpu.little.governor            u:object_r:exported_system_prop:s0

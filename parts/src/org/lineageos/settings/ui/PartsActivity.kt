@@ -28,6 +28,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import org.lineageos.settings.ui.screens.AppearanceScreen
@@ -67,9 +68,11 @@ enum class Route(val key: String) {
     KERNEL_MANAGER("kernel_manager"),
     GPU_MANAGER("gpu_manager"),
     CORE_CONTROL("core_control"),
+    NETWORK("network"),
     HYPERCHARGE("hypercharge"),
     REVERSE_CHARGE(PartsActivity.ROUTE_REVERSE_CHARGE),
     ZRAM("zram"),
+    BATTERY_HEALTH("battery_health"),
     CLEAR_SPEAKER("clear_speaker"),
     MISOUND("misound"),
     AUX_CAMERA("aux_camera"),
@@ -126,6 +129,9 @@ private fun PartsApp(pendingRoute: String?, onRouteConsumed: () -> Unit) {
     var stack by rememberSaveable { mutableStateOf(listOf(Route.DASHBOARD.key)) }
     // Bumped on resume and on every navigation so pages re-read live system state.
     var refreshTick by remember { mutableIntStateOf(0) }
+    // Retains each route's saveable state (e.g. the dashboard scroll position) across
+    // navigation, so returning from a sub-screen does not jump back to the top.
+    val stateHolder = rememberSaveableStateHolder()
 
     LifecycleResumeEffect(Unit) {
         refreshTick++
@@ -170,6 +176,7 @@ private fun PartsApp(pendingRoute: String?, onRouteConsumed: () -> Unit) {
             label = "route",
         ) { route ->
             val onBack = ::back
+            stateHolder.SaveableStateProvider(route.key) {
             when (route) {
                 Route.DASHBOARD -> DashboardScreen(refreshTick, ::navigate)
                 Route.REFRESH_RATE -> RefreshRateScreen(onBack)
@@ -182,9 +189,11 @@ private fun PartsApp(pendingRoute: String?, onRouteConsumed: () -> Unit) {
                 Route.KERNEL_MANAGER -> KernelManagerScreen(onBack)
                 Route.GPU_MANAGER -> GpuManagerScreen(onBack)
                 Route.CORE_CONTROL -> CoreControlScreen(onBack)
+                Route.NETWORK -> NetworkScreen(onBack)
                 Route.HYPERCHARGE -> HyperChargeScreen(onBack)
                 Route.REVERSE_CHARGE -> ReverseChargeScreen(onBack)
                 Route.ZRAM -> ZramScreen(onBack)
+                Route.BATTERY_HEALTH -> BatteryHealthScreen(onBack)
                 Route.CLEAR_SPEAKER -> ClearSpeakerScreen(onBack)
                 Route.MISOUND -> MiSoundScreen(onBack)
                 Route.AUX_CAMERA -> AuxCameraScreen(onBack)
@@ -195,6 +204,7 @@ private fun PartsApp(pendingRoute: String?, onRouteConsumed: () -> Unit) {
                     colorMode = it
                 }
                 Route.CREDITS -> CreditsScreen(onBack)
+            }
             }
         }
     }

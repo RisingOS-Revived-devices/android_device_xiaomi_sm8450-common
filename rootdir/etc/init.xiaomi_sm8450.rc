@@ -389,6 +389,10 @@ on property:vendor.post_boot.parsed=1 && property:persist.sys.parts.gpu.max_freq
     write /sys/class/kgsl/kgsl-3d0/devfreq/max_freq ${persist.sys.parts.gpu.max_frequency}
     write /sys/class/kgsl/kgsl-3d0/max_clock_mhz ${persist.sys.parts.gpu.max_clock}
 
+# Network: XiaomiParts TCP congestion control (app sets the prop, init writes the sysctl as root)
+on property:vendor.post_boot.parsed=1 && property:persist.sys.parts.net.tcp_congestion=*
+    write /proc/sys/net/ipv4/tcp_congestion_control ${persist.sys.parts.net.tcp_congestion}
+
 # CPU Little Cluster (policy0)
 on property:vendor.post_boot.parsed=1 && property:persist.sys.parts.cpu.little.min_frequency=*
     write /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq ${persist.sys.parts.cpu.little.min_frequency}

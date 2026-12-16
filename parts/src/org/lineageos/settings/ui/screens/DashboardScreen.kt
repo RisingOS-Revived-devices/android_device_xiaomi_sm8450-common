@@ -42,6 +42,8 @@ import androidx.compose.material.icons.rounded.Brush
 import androidx.compose.material.icons.rounded.DeveloperBoard
 import androidx.compose.material.icons.rounded.GraphicEq
 import androidx.compose.material.icons.rounded.GridView
+import androidx.compose.material.icons.rounded.MonitorHeart
+import androidx.compose.material.icons.rounded.NetworkCheck
 import androidx.compose.material.icons.rounded.Layers
 import androidx.compose.material.icons.rounded.LightMode
 import androidx.compose.material.icons.rounded.Memory
@@ -182,6 +184,8 @@ fun DashboardScreen(refreshTick: Int, navigate: (Route) -> Unit) {
             Card(Route.GPU_MANAGER, Icons.Rounded.DeveloperBoard, R.string.gpu_manager_title, state.gpuModel),
             Card(Route.CORE_CONTROL, Icons.Rounded.GridView, R.string.core_control_title,
                 stringResource(R.string.core_card_summary, state.coresOnline, CoreControlUtils.NUM_CORES)),
+            Card(Route.NETWORK, Icons.Rounded.NetworkCheck, R.string.network_title,
+                stringResource(R.string.network_card_summary)),
         )),
         Section(R.string.section_battery_memory, listOf(
             Card(Route.HYPERCHARGE, Icons.Rounded.Bolt, R.string.hypercharge_title,
@@ -198,6 +202,8 @@ fun DashboardScreen(refreshTick: Int, navigate: (Route) -> Unit) {
                 }),
             Card(Route.ZRAM, Icons.Rounded.Layers, R.string.zram_title,
                 stringResource(R.string.zram_card_summary, state.zramCompression, state.swappiness)),
+            Card(Route.BATTERY_HEALTH, Icons.Rounded.MonitorHeart, R.string.battery_health_title,
+                stringResource(R.string.battery_health_card_summary)),
         )),
         Section(R.string.section_audio, listOf(
             Card(Route.MISOUND, Icons.Rounded.GraphicEq, R.string.misound_title,

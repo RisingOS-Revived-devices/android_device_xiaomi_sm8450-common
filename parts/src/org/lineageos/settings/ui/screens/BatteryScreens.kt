@@ -7,6 +7,8 @@
 package org.lineageos.settings.ui.screens
 
 import android.widget.Toast
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -15,10 +17,15 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import org.lineageos.settings.ui.components.StatCard
+import org.lineageos.settings.utils.FileUtils
 import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.LifecycleResumeEffect
@@ -202,5 +209,65 @@ fun ZramScreen(onBack: () -> Unit) {
             title = { Text(stringResource(R.string.zram_title)) },
             text = { Text(stringResource(R.string.zram_reboot_recommended), style = MaterialTheme.typography.bodyMedium) },
         )
+    }
+}
+
+private data class BatteryHealth(
+    val health: String, val capacity: String, val cycles: String,
+    val temperature: String, val voltage: String, val soh: String,
+    val status: String, val technology: String,
+)
+
+private fun readBatteryHealth(): BatteryHealth {
+    fun r(p: String) = FileUtils.readOneLine(p)?.trim()?.takeIf { it.isNotEmpty() }
+    val base = "/sys/class/power_supply/battery"
+    val dash = "—"
+    val capacity = r("$base/capacity")?.let { "$it%" } ?: dash
+    val health = r("$base/health") ?: dash
+    val cycles = r("/sys/class/power_supply/bms/cycle_count") ?: r("$base/cycle_count") ?: dash
+    val temperature = r("$base/temp")?.toIntOrNull()?.let { String.format("%.1f°C", it / 10.0) } ?: dash
+    val voltage = r("$base/voltage_now")?.toLongOrNull()?.let { String.format("%.2f V", it / 1_000_000.0) } ?: dash
+    val full = r("$base/charge_full")?.toLongOrNull()
+    val design = r("$base/charge_full_design")?.toLongOrNull()
+    val soh = if (full != null && design != null && design > 0) "${full * 100 / design}%" else dash
+    val status = r("$base/status") ?: dash
+    val technology = r("$base/technology") ?: dash
+    return BatteryHealth(health, capacity, cycles, temperature, voltage, soh, status, technology)
+}
+
+@Composable
+fun BatteryHealthScreen(onBack: () -> Unit) {
+    val info by produceState<BatteryHealth?>(null) {
+        value = withContext(Dispatchers.IO) { readBatteryHealth() }
+    }
+    PartsPage(stringResource(R.string.battery_health_title), onBack) {
+        val s = info
+        if (s != null) {
+            item {
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    StatCard(stringResource(R.string.battery_health_soh), s.soh, Modifier.weight(1f))
+                    StatCard(stringResource(R.string.battery_health_cycles), s.cycles, Modifier.weight(1f))
+                }
+            }
+            item {
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    StatCard(stringResource(R.string.battery_health_level), s.capacity, Modifier.weight(1f))
+                    StatCard(stringResource(R.string.battery_health_health), s.health, Modifier.weight(1f))
+                }
+            }
+            item {
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    StatCard(stringResource(R.string.battery_health_temp), s.temperature, Modifier.weight(1f))
+                    StatCard(stringResource(R.string.battery_health_voltage), s.voltage, Modifier.weight(1f))
+                }
+            }
+            item {
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    StatCard(stringResource(R.string.battery_health_status), s.status, Modifier.weight(1f))
+                    StatCard(stringResource(R.string.battery_health_tech), s.technology, Modifier.weight(1f))
+                }
+            }
+        }
+        item { NoteText(stringResource(R.string.battery_health_note)) }
     }
 }
