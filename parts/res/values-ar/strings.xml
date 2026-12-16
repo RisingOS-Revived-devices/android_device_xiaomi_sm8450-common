@@ -299,4 +299,19 @@
     <string name="misound_eq_blues">بلوز</string>
     <string name="misound_eq_electronic">إلكتروني</string>
     <string name="misound_eq_metal">ميتال</string>
+    <string name="battery_health_title">صحة البطارية</string>
+    <string name="battery_health_card_summary">السعة والدورات ودرجة الحرارة</string>
+    <string name="battery_health_soh">حالة الصحة</string>
+    <string name="battery_health_cycles">عدد الدورات</string>
+    <string name="battery_health_level">مستوى الشحن</string>
+    <string name="battery_health_health">الصحة المبلغ عنها</string>
+    <string name="battery_health_temp">درجة الحرارة</string>
+    <string name="battery_health_voltage">الجهد</string>
+    <string name="battery_health_status">الحالة</string>
+    <string name="battery_health_tech">التقنية</string>
+    <string name="battery_health_note">حالة الصحة هي الشحنة الكاملة الحالية مقارنةً بالسعة التصميمية. القيم للقراءة فقط ويبلغ عنها مقياس شحن البطارية.</string>
+    <string name="network_title">الشبكة</string>
+    <string name="network_card_summary">التحكم في ازدحام TCP</string>
+    <string name="network_tcp_congestion">التحكم في ازدحام TCP</string>
+    <string name="network_note">يحدد خوارزمية التحكم في ازدحام TCP الخاصة بالنواة. يمكن أن يحسّن BBR الإنتاجية على الوصلات ذات الفقد أو زمن الوصول العالي؛ وتُعد cubic الخيار الافتراضي القياسي. تُطبَّق عند الإقلاع.</string>
 </resources>

@@ -299,4 +299,19 @@
     <string name="misound_eq_blues">Blues</string>
     <string name="misound_eq_electronic">Elektronisch</string>
     <string name="misound_eq_metal">Metal</string>
+    <string name="battery_health_title">Akkuzustand</string>
+    <string name="battery_health_card_summary">Kapazität, Zyklen, Temperatur</string>
+    <string name="battery_health_soh">Gesundheitszustand</string>
+    <string name="battery_health_cycles">Ladezyklen</string>
+    <string name="battery_health_level">Ladestand</string>
+    <string name="battery_health_health">Gemeldeter Zustand</string>
+    <string name="battery_health_temp">Temperatur</string>
+    <string name="battery_health_voltage">Spannung</string>
+    <string name="battery_health_status">Status</string>
+    <string name="battery_health_tech">Technologie</string>
+    <string name="battery_health_note">Der Gesundheitszustand ist die aktuelle Vollladung im Verhältnis zur Designkapazität. Die Werte sind schreibgeschützt und werden vom Akku-Ladestandsmesser gemeldet.</string>
+    <string name="network_title">Netzwerk</string>
+    <string name="network_card_summary">TCP-Überlastungskontrolle</string>
+    <string name="network_tcp_congestion">TCP-Überlastungskontrolle</string>
+    <string name="network_note">Wählt den TCP-Überlastungskontrollalgorithmus des Kernels. BBR kann den Durchsatz bei verlustbehafteten oder Verbindungen mit hoher Latenz verbessern; cubic ist die Standardeinstellung. Wird beim Start angewendet.</string>
 </resources>

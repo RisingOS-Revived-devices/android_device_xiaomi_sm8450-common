@@ -299,4 +299,19 @@
     <string name="misound_eq_blues">Blues</string>
     <string name="misound_eq_electronic">Điện tử</string>
     <string name="misound_eq_metal">Metal</string>
+    <string name="battery_health_title">Tình trạng pin</string>
+    <string name="battery_health_card_summary">Dung lượng, chu kỳ, nhiệt độ</string>
+    <string name="battery_health_soh">Tình trạng sức khỏe</string>
+    <string name="battery_health_cycles">Số chu kỳ</string>
+    <string name="battery_health_level">Mức sạc</string>
+    <string name="battery_health_health">Sức khỏe báo cáo</string>
+    <string name="battery_health_temp">Nhiệt độ</string>
+    <string name="battery_health_voltage">Điện áp</string>
+    <string name="battery_health_status">Trạng thái</string>
+    <string name="battery_health_tech">Công nghệ</string>
+    <string name="battery_health_note">Tình trạng sức khỏe là mức sạc đầy hiện tại so với dung lượng thiết kế. Các giá trị chỉ đọc và được báo cáo bởi cảm biến dung lượng pin.</string>
+    <string name="network_title">Mạng</string>
+    <string name="network_card_summary">Kiểm soát tắc nghẽn TCP</string>
+    <string name="network_tcp_congestion">Kiểm soát tắc nghẽn TCP</string>
+    <string name="network_note">Chọn thuật toán kiểm soát tắc nghẽn TCP của nhân. BBR có thể cải thiện thông lượng trên các liên kết mất gói hoặc độ trễ cao; cubic là mặc định tiêu chuẩn. Áp dụng khi khởi động.</string>
 </resources>

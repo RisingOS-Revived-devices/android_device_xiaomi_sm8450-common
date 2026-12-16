@@ -299,4 +299,19 @@
     <string name="misound_eq_blues">Blues</string>
     <string name="misound_eq_electronic">Elettronica</string>
     <string name="misound_eq_metal">Metal</string>
+    <string name="battery_health_title">Stato della batteria</string>
+    <string name="battery_health_card_summary">Capacità, cicli, temperatura</string>
+    <string name="battery_health_soh">Stato di salute</string>
+    <string name="battery_health_cycles">Conteggio cicli</string>
+    <string name="battery_health_level">Livello di carica</string>
+    <string name="battery_health_health">Salute segnalata</string>
+    <string name="battery_health_temp">Temperatura</string>
+    <string name="battery_health_voltage">Tensione</string>
+    <string name="battery_health_status">Stato</string>
+    <string name="battery_health_tech">Tecnologia</string>
+    <string name="battery_health_note">Lo stato di salute è la carica completa attuale rispetto alla capacità nominale. I valori sono di sola lettura e segnalati dal misuratore della batteria.</string>
+    <string name="network_title">Rete</string>
+    <string name="network_card_summary">Controllo della congestione TCP</string>
+    <string name="network_tcp_congestion">Controllo della congestione TCP</string>
+    <string name="network_note">Seleziona l\'algoritmo di controllo della congestione TCP del kernel. BBR può migliorare il throughput su collegamenti con perdite o ad alta latenza; cubic è il valore predefinito standard. Applicato all\'avvio.</string>
 </resources>

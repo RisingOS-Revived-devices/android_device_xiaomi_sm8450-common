@@ -299,4 +299,19 @@
     <string name="misound_eq_blues">蓝调</string>
     <string name="misound_eq_electronic">电子</string>
     <string name="misound_eq_metal">金属</string>
+    <string name="battery_health_title">电池健康</string>
+    <string name="battery_health_card_summary">容量、循环、温度</string>
+    <string name="battery_health_soh">健康状态</string>
+    <string name="battery_health_cycles">循环次数</string>
+    <string name="battery_health_level">电量</string>
+    <string name="battery_health_health">报告的健康度</string>
+    <string name="battery_health_temp">温度</string>
+    <string name="battery_health_voltage">电压</string>
+    <string name="battery_health_status">状态</string>
+    <string name="battery_health_tech">工艺</string>
+    <string name="battery_health_note">健康状态是当前满电量与设计容量的比值。数值为只读，由电池电量计报告。</string>
+    <string name="network_title">网络</string>
+    <string name="network_card_summary">TCP 拥塞控制</string>
+    <string name="network_tcp_congestion">TCP 拥塞控制</string>
+    <string name="network_note">选择内核的 TCP 拥塞控制算法。BBR 可提升高丢包或高延迟链路的吞吐量；cubic 为标准默认值。开机时应用。</string>
 </resources>

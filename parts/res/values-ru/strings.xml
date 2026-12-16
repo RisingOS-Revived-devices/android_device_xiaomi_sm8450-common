@@ -299,4 +299,19 @@
     <string name="misound_eq_blues">Блюз</string>
     <string name="misound_eq_electronic">Электроника</string>
     <string name="misound_eq_metal">Метал</string>
+    <string name="battery_health_title">Состояние батареи</string>
+    <string name="battery_health_card_summary">Ёмкость, циклы, температура</string>
+    <string name="battery_health_soh">Состояние здоровья</string>
+    <string name="battery_health_cycles">Число циклов</string>
+    <string name="battery_health_level">Уровень заряда</string>
+    <string name="battery_health_health">Заявленное состояние</string>
+    <string name="battery_health_temp">Температура</string>
+    <string name="battery_health_voltage">Напряжение</string>
+    <string name="battery_health_status">Статус</string>
+    <string name="battery_health_tech">Технология</string>
+    <string name="battery_health_note">Состояние здоровья — это текущий полный заряд по отношению к проектной ёмкости. Значения доступны только для чтения и сообщаются датчиком заряда батареи.</string>
+    <string name="network_title">Сеть</string>
+    <string name="network_card_summary">Управление перегрузкой TCP</string>
+    <string name="network_tcp_congestion">Управление перегрузкой TCP</string>
+    <string name="network_note">Выбирает алгоритм управления перегрузкой TCP ядра. BBR может повысить пропускную способность на каналах с потерями или высокой задержкой; cubic — стандартный вариант по умолчанию. Применяется при загрузке.</string>
 </resources>

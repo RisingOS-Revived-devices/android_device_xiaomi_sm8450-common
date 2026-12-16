@@ -299,4 +299,19 @@
     <string name="misound_eq_blues">Blues</string>
     <string name="misound_eq_electronic">Elektronik</string>
     <string name="misound_eq_metal">Metal</string>
+    <string name="battery_health_title">Pil sağlığı</string>
+    <string name="battery_health_card_summary">Kapasite, döngü, sıcaklık</string>
+    <string name="battery_health_soh">Sağlık durumu</string>
+    <string name="battery_health_cycles">Döngü sayısı</string>
+    <string name="battery_health_level">Şarj seviyesi</string>
+    <string name="battery_health_health">Bildirilen sağlık</string>
+    <string name="battery_health_temp">Sıcaklık</string>
+    <string name="battery_health_voltage">Voltaj</string>
+    <string name="battery_health_status">Durum</string>
+    <string name="battery_health_tech">Teknoloji</string>
+    <string name="battery_health_note">Sağlık durumu, mevcut tam şarjın tasarım kapasitesine oranıdır. Değerler salt okunurdur ve pil yakıt göstergesi tarafından bildirilir.</string>
+    <string name="network_title">Ağ</string>
+    <string name="network_card_summary">TCP tıkanıklık denetimi</string>
+    <string name="network_tcp_congestion">TCP tıkanıklık denetimi</string>
+    <string name="network_note">Çekirdeğin TCP tıkanıklık denetimi algoritmasını seçer. BBR, kayıplı veya yüksek gecikmeli bağlantılarda verimi artırabilir; cubic standart varsayılandır. Açılışta uygulanır.</string>
 </resources>

@@ -299,4 +299,19 @@
     <string name="misound_eq_blues">ब्लूज़</string>
     <string name="misound_eq_electronic">इलेक्ट्रॉनिक</string>
     <string name="misound_eq_metal">मेटल</string>
+    <string name="battery_health_title">बैटरी हेल्थ</string>
+    <string name="battery_health_card_summary">क्षमता, चक्र, तापमान</string>
+    <string name="battery_health_soh">स्वास्थ्य स्थिति</string>
+    <string name="battery_health_cycles">चक्र गणना</string>
+    <string name="battery_health_level">चार्ज स्तर</string>
+    <string name="battery_health_health">रिपोर्ट किया गया स्वास्थ्य</string>
+    <string name="battery_health_temp">तापमान</string>
+    <string name="battery_health_voltage">वोल्टेज</string>
+    <string name="battery_health_status">स्थिति</string>
+    <string name="battery_health_tech">तकनीक</string>
+    <string name="battery_health_note">स्वास्थ्य स्थिति मौजूदा पूर्ण चार्ज की डिज़ाइन क्षमता से तुलना है। मान केवल पढ़ने के लिए हैं और बैटरी फ्यूल गेज द्वारा रिपोर्ट किए जाते हैं।</string>
+    <string name="network_title">नेटवर्क</string>
+    <string name="network_card_summary">TCP कंजेशन नियंत्रण</string>
+    <string name="network_tcp_congestion">TCP कंजेशन नियंत्रण</string>
+    <string name="network_note">कर्नेल का TCP कंजेशन नियंत्रण एल्गोरिदम चुनता है। BBR हानिपूर्ण या उच्च-विलंबता लिंक पर थ्रूपुट बेहतर कर सकता है; cubic मानक डिफ़ॉल्ट है। बूट पर लागू होता है।</string>
 </resources>

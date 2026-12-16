@@ -299,4 +299,19 @@
     <string name="misound_eq_blues">Blues</string>
     <string name="misound_eq_electronic">Elektronik</string>
     <string name="misound_eq_metal">Metal</string>
+    <string name="battery_health_title">Kesehatan baterai</string>
+    <string name="battery_health_card_summary">Kapasitas, siklus, suhu</string>
+    <string name="battery_health_soh">Status kesehatan</string>
+    <string name="battery_health_cycles">Jumlah siklus</string>
+    <string name="battery_health_level">Tingkat pengisian</string>
+    <string name="battery_health_health">Kesehatan yang dilaporkan</string>
+    <string name="battery_health_temp">Suhu</string>
+    <string name="battery_health_voltage">Tegangan</string>
+    <string name="battery_health_status">Status</string>
+    <string name="battery_health_tech">Teknologi</string>
+    <string name="battery_health_note">Status kesehatan adalah pengisian penuh saat ini dibandingkan kapasitas desain. Nilai hanya-baca dan dilaporkan oleh pengukur baterai.</string>
+    <string name="network_title">Jaringan</string>
+    <string name="network_card_summary">Kontrol kongesti TCP</string>
+    <string name="network_tcp_congestion">Kontrol kongesti TCP</string>
+    <string name="network_note">Memilih algoritme kontrol kongesti TCP kernel. BBR dapat meningkatkan throughput pada tautan dengan kehilangan paket atau latensi tinggi; cubic adalah default standar. Diterapkan saat boot.</string>
 </resources>
