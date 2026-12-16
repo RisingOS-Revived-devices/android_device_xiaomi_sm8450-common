@@ -5,6 +5,12 @@ persist.camera.LEUELCPPLO           u:object_r:exported_default_prop:s0
 
 # Marketing name and device features, read by XiaomiParts
 ro.product.marketname                        u:object_r:build_prop:s0 exact string
+
+# Xiaomi properties read by vendor blobs (qcrild)
+ro.fota.oem                                  u:object_r:build_prop:s0 exact string
+ro.mi.os.version.code                        u:object_r:build_prop:s0 exact string
+ro.mi.os.version.incremental                 u:object_r:build_prop:s0 exact string
+ro.product.mod_device                        u:object_r:build_prop:s0 exact string
 ro.xiaomiparts.hbm                           u:object_r:build_prop:s0 exact bool
 ro.xiaomiparts.hypercharge.max_watts         u:object_r:build_prop:s0 exact int
 
