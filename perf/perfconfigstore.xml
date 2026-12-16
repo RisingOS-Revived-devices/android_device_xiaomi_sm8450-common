@@ -9,7 +9,7 @@
         <Prop Name="vendor.perf.expensive_rendering" Value="1" />
         <!-- BoostFramework: gesture fling + app compaction (floor stays on power HAL 0x1080 T1) -->
         <Prop Name="vendor.perf.gestureflingboost.enable" Value="true" />
-        <Prop Name="vendor.perf.horizontalflingboost" Value="true" />
+        <Prop Name="vendor.perf.topAppRenderThreadBoost.enable" Value="true" />
         <Prop Name="vendor.appcompact.enable_app_compact" Value="true" />
     </PerfConfigs>
 </PerfConfigsStore>
