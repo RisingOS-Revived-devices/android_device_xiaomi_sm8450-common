@@ -145,7 +145,9 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('.+<instance>software</instance>\n', ''),
     (
         'vendor/bin/poweropt-service',
+        'vendor/lib64/libapengine.so',
         'vendor/lib64/libdpps.so',
+        'vendor/lib64/liblearningmodule.so',
         'vendor/lib64/libpowercallback.so',
         'vendor/lib64/libpowercore.so',
         'vendor/lib64/libpsmoptfeature.so',
