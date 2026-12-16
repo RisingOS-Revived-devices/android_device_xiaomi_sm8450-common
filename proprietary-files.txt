@@ -927,9 +927,9 @@ vendor/etc/vintf/manifest/vendor.qti.hardware.dsp-service.xml|c02c767856a1e8ef25
 vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so|cdf78fd543aa541925a3a4232221bbe1ae0bcb74
 
 # Graphics (Adreno) - 891.17.3h (A7x/A730), pinned to the blobs in vendor/xiaomi/sm8450-common
-vendor/gpu/kbc/sequence_manifest.bin|17e1f9149826ef478502c750bcf9352274097c80
-vendor/gpu/kbc/unified_kbcs_64.bin|bdfadc6b8e03d7da5b8d31b4f7688e7dba4b07ce
-vendor/gpu/kbc/unified_ksqs.bin|e3470ad9fc644aea9c02dee948bb210149408dda
+vendor/gpu/kbc/sequence_manifest.bin|e594bac3c4d878408b2b267627a4147c0caad3f9
+vendor/gpu/kbc/unified_kbcs_64.bin|20985b30dd903dd6ce9225636a78ba99c348178a
+vendor/gpu/kbc/unified_ksqs.bin|1e582dcd3765862282bd149a238837b3a389344a
 vendor/lib64/egl/eglSubDriverAndroid.so|906952a514ae3b5498b9f99df20c41c8a5986897
 vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so|44df97e68a81ca7a6e1adcab8b1c82a1810e0da5
 vendor/lib64/egl/libGLESv1_CM_adreno.so|4d98044e8d956ded1d04a6152306f545ac3fa6cc
@@ -937,7 +937,7 @@ vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so|7f
 vendor/lib64/egl/libVkLayer_ADRENO_qprofiler.so|5273ba6737eb0fe52ada01ddddfd589fe7f863bc
 vendor/lib64/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib64/libq3dtools_adreno.so|83584c05e4d63df8a303d97477df5175cb522b71
 vendor/lib64/egl/libq3dtools_esx.so|8811fb330032503ea637e9f51c330066fce52cf0
-vendor/lib64/libCB.so|30a135d8811a1a0b48d977339e0d2c243b182773
+vendor/lib64/libCB.so|8bac2bbb1f06acebf734d1ae98010b1a12b37a9e
 vendor/lib64/libOpenCL.so|454b8aaada3a5c449ae90e2232eb761e743fda06
 vendor/lib64/libOpenCL_adreno.so|93a35804028c7636718a392fd2c0dd2b536f895a
 vendor/lib64/libadreno_app_profiles.so|5b75ffed3e82ce3ca0d67cbbe5b77a4d27c9abf7
