@@ -336,6 +336,20 @@ vendor/etc/public.libraries.txt
 # NFC
 vendor/lib64/libsn100u_fw.so
 
+# Perf - BoostFramework (QTI CLO perf stack)
+system/framework/QPerformance.jar
+system/framework/UxPerformance.jar
+system/framework/QXPerformance.jar
+system/lib64/vendor.qti.hardware.perf2-V1-ndk.so
+system_ext/bin/perfservice
+system_ext/etc/init/perfservice.rc
+system_ext/etc/seccomp_policy/perfservice.policy
+system_ext/lib64/libqti_performance.so
+system_ext/lib64/libqti-perfd-client_system.so
+system_ext/lib64/libqti-iopd-client_system.so
+system_ext/lib64/vendor.qti.hardware.iop@2.0.so
+system_ext/lib64/libqti-at.so
+
 # Perf
 vendor/bin/hw/vendor.qti.hardware.perf-hal-service
 vendor/etc/init/vendor.qti.hardware.perf-hal-service.rc

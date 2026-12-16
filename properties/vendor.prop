@@ -224,6 +224,10 @@ vendor.netflix.bsp_rev=Q8450-34634-1
 # Perf
 ro.vendor.extension_library=libqti-perfd-client.so
 vendor.perf.framepacing.enable=1
+# BoostFramework: ScrollOptimizer, SilkyScrolls (DRAG) and ActivityTrigger
+ro.vendor.perf.scroll_opt=true
+ro.vendor.perf.ss=true
+ro.vendor.at_library=libqti-at.so
 
 # Radio
 persist.dbg.volte_avail_ovr=1

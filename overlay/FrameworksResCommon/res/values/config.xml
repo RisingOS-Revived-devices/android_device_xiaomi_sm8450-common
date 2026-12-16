@@ -208,4 +208,7 @@
          manager will disable alpha trasformation in animations where not
          strictly needed. -->
     <bool name="config_sf_limitedAlpha">true</bool>
+
+    <!-- Enable QTI BoostFramework (QPerformance/UxPerformance/QXPerformance) -->
+    <bool name="config_supportsBoostFramework">true</bool>
 </resources>
