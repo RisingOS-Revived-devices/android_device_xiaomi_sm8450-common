@@ -10,6 +10,8 @@
 
 #include <android-base/logging.h>
 
+#include <thread>
+
 bool readBool(int fd) {
     char c;
     int rc;
@@ -58,4 +60,13 @@ std::shared_ptr<disp_event_resp> parseDispEvent(int fd) {
     }
 
     return response;
+}
+
+void throttleWakeup(std::chrono::steady_clock::time_point* last,
+                    std::chrono::milliseconds minInterval) {
+    const auto next = *last + minInterval;
+    if (std::chrono::steady_clock::now() < next) {
+        std::this_thread::sleep_until(next);
+    }
+    *last = std::chrono::steady_clock::now();
 }

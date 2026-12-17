@@ -17,6 +17,7 @@
 #include "SensorNotifierUtils.h"
 
 static const std::string kTouchDevice = "/dev/xiaomi-touch";
+static constexpr std::chrono::milliseconds kMinWakeInterval{50};
 
 using android::hardware::Return;
 using android::hardware::Void;
@@ -109,6 +110,7 @@ void NonUiNotifier::notify() {
     // gesture state set before boot would otherwise never reach the sensor.
     syncState();
 
+    std::chrono::steady_clock::time_point lastWake{};
     while (mActive) {
         int rc = poll(pollfds, paths.size(), 500);
         if (rc < 0) {
@@ -118,6 +120,7 @@ void NonUiNotifier::notify() {
         if (rc == 0) {
             continue;
         }
+        throttleWakeup(&lastWake, kMinWakeInterval);
 
         syncState();
     }
