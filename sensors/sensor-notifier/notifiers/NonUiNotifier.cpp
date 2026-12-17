@@ -86,6 +86,7 @@ void NonUiNotifier::notify() {
         pollfds[i].events = POLLPRI;
     }
 
+    int lastEnabled = -1;
     // Read every node: an unread sysfs node keeps poll() returning at once,
     // which turns this into a busy loop that floods the sensor HAL.
     auto syncState = [&]() {
@@ -93,6 +94,10 @@ void NonUiNotifier::notify() {
         for (size_t i = 0; i < paths.size(); ++i) {
             enabled |= readBool(pollfds[i].fd);
         }
+        if (static_cast<int>(enabled) == lastEnabled) {
+            return;
+        }
+        lastEnabled = enabled;
         if (enabled) {
             res = checkQueueCall(mQueue->enableSensor(mSensorHandle, 20000 /* sample period */, 0 /* latency */));
             if (res != Result::OK) {
