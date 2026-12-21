@@ -930,16 +930,16 @@ vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so|cdf78fd543aa541925a3a4232221bbe1a
 vendor/gpu/kbc/sequence_manifest.bin|e594bac3c4d878408b2b267627a4147c0caad3f9
 vendor/gpu/kbc/unified_kbcs_64.bin|20985b30dd903dd6ce9225636a78ba99c348178a
 vendor/gpu/kbc/unified_ksqs.bin|1e582dcd3765862282bd149a238837b3a389344a
-vendor/lib64/egl/eglSubDriverAndroid.so|906952a514ae3b5498b9f99df20c41c8a5986897
+vendor/lib64/egl/eglSubDriverAndroid.so|63b98306e253b9caabce5933d5ee97407c6f7a14
 vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so|44df97e68a81ca7a6e1adcab8b1c82a1810e0da5
 vendor/lib64/egl/libGLESv1_CM_adreno.so|4d98044e8d956ded1d04a6152306f545ac3fa6cc
 vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so|7fcb46b207f5b57fba599be9184dbd1fa141e9ea
 vendor/lib64/egl/libVkLayer_ADRENO_qprofiler.so|5273ba6737eb0fe52ada01ddddfd589fe7f863bc
 vendor/lib64/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib64/libq3dtools_adreno.so|83584c05e4d63df8a303d97477df5175cb522b71
 vendor/lib64/egl/libq3dtools_esx.so|8811fb330032503ea637e9f51c330066fce52cf0
-vendor/lib64/libCB.so|8bac2bbb1f06acebf734d1ae98010b1a12b37a9e
+vendor/lib64/libCB.so|9c1d6f994118d95ee372b3d20417374cd6fad1ec
 vendor/lib64/libOpenCL.so|454b8aaada3a5c449ae90e2232eb761e743fda06
-vendor/lib64/libOpenCL_adreno.so|93a35804028c7636718a392fd2c0dd2b536f895a
+vendor/lib64/libOpenCL_adreno.so|b490b02d75bdcb57165a3c0b6ec63554e71f84b2
 vendor/lib64/libadreno_app_profiles.so|5b75ffed3e82ce3ca0d67cbbe5b77a4d27c9abf7
 vendor/lib64/libadreno_utils.so|8e189ebf5d0072f0459332648dc4bf9888a7c773
 vendor/lib64/vendor.qti.hardware.hexlp-V2-ndk.so|5474ad209062594892b53354b2749e9f72bed4cc
@@ -949,9 +949,14 @@ vendor/lib64/libgsl.so|c1cca08ee87d25ab5380af9ea1b34c8e3081b0ca
 vendor/lib64/libkcl.so|ba90c15dc9fde7afdee6e1c31baf006b1ff84d87
 vendor/lib64/libkernelmanager.so|fd34aa6e28eea78af3b9c60e1e101a59694698f0
 vendor/lib64/libllvm-glnext.so|37a18316f1462bac4cb5a85b1a5b7e8fdbe48b57
-vendor/lib64/libllvm-qcom.so|2982de72d1757c02a4f24c10e1dd1ac6ea7b281e
+vendor/lib64/libllvm-qcom.so|c5b21de4faa050f27d0bb2d77a575144763d8fa8
 vendor/lib64/libllvm-qgl.so|15fc77ce85fb19b19a68aff0fe5b84337b2dd2fa
 vendor/lib64/vendor.qti.qspmhal@1.0.so|c4483c88346e8aee18eb34ba097d9ec784b4d571
+
+# Graphics (OpenCL) - isolated 863.1 stack, libCB linked to libgsl_cl/libadreno_utils_cl
+vendor/lib64/libadreno_compiler_cl.so|0e739ed8594d47dce7a45d9176f0a5893fff70f5
+vendor/lib64/libadreno_utils_cl.so|9e4cfeafe5512677d5050b4233b12a92edafbe76
+vendor/lib64/libgsl_cl.so|de2442eeb068e3d9b8bae58807839949faaf043d
 
 # Graphics (Adreno firmware) - from linux-firmware 20261019
 vendor/firmware/a730_sqe.fw|920d6db39c8852be3a898d782b58378a39629ec6
