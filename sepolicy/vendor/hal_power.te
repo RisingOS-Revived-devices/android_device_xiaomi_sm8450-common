@@ -2,6 +2,8 @@
 allow hal_power_default vendor_latency_device:chr_file { open write };
 
 # Laminar ADPF: raise the scheduler util floor (uclamp.min via sched_setattr) on the
-# frame threads a hint session reports. Needs CAP_SYS_NICE and setsched on app threads.
+# frame threads a hint session reports. Needs CAP_SYS_NICE and setsched on app threads,
+# which run at another MLS level, and on the SurfaceFlinger and system_server sessions.
+typeattribute hal_power_default mlstrustedsubject;
 allow hal_power_default self:global_capability_class_set sys_nice;
-allow hal_power_default appdomain:process { getsched setsched };
+allow hal_power_default { appdomain surfaceflinger system_server }:process { getsched setsched };
