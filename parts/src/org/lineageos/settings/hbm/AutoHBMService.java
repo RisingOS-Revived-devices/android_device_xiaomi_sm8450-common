@@ -206,13 +206,12 @@ public class AutoHBMService extends Service {
                 HbmUtils.writeHbm(true);
                 Settings.System.putInt(getContentResolver(),
                         Settings.System.SCREEN_BRIGHTNESS, DEFAULT_BRIGHTNESS);
-            } else if (!handOverToManualHbm()) {
+            // Without a stored brightness Auto HBM is not on. This runs on every screen off,
+            // when the panel no longer takes the write.
+            } else if (mStoredBrightness != -1 && !handOverToManualHbm()) {
                 HbmUtils.writeHbm(false);
-                if (mStoredBrightness != -1) {
-                    HbmUtils.releaseManualBrightness(this, mStoredBrightnessMode,
-                            mStoredBrightness);
-                    clearStoredBrightness();
-                }
+                HbmUtils.releaseManualBrightness(this, mStoredBrightnessMode, mStoredBrightness);
+                clearStoredBrightness();
             }
         } catch (Throwable t) {
             Log.e(TAG, "setHbmImmediate(" + enable + ") failed", t);
