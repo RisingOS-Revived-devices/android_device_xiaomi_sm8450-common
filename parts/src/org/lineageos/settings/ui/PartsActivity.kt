@@ -33,6 +33,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import org.lineageos.settings.ui.screens.AppearanceScreen
 import org.lineageos.settings.ui.screens.AuxCameraScreen
+import org.lineageos.settings.ui.screens.BatteryHealthScreen
 import org.lineageos.settings.ui.screens.ClearSpeakerScreen
 import org.lineageos.settings.ui.screens.CoreControlScreen
 import org.lineageos.settings.ui.screens.CreditsScreen
@@ -43,6 +44,7 @@ import org.lineageos.settings.ui.screens.HbmScreen
 import org.lineageos.settings.ui.screens.HyperChargeScreen
 import org.lineageos.settings.ui.screens.KernelManagerScreen
 import org.lineageos.settings.ui.screens.MiSoundScreen
+import org.lineageos.settings.ui.screens.NetworkScreen
 import org.lineageos.settings.ui.screens.PowerProfileScreen
 import org.lineageos.settings.ui.screens.RefreshRateScreen
 import org.lineageos.settings.ui.screens.ResolutionScreen
