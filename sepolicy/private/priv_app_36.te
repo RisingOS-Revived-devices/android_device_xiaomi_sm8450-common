@@ -1,0 +1,2 @@
+# BoostFramework in apps; device/qcom/sepolicy only covers platform_app_36
+hal_client_domain(priv_app_36, vendor_hal_perf)
