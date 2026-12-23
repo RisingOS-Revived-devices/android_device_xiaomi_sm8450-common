@@ -21,8 +21,8 @@ public final class GameEngineUtils {
     // Learning module hints that BoostFramework doesn't name
     private static final int VENDOR_HINT_APP_WORKLOAD_TYPE = 0x00001044;
     private static final int VENDOR_HINT_GAME_ACTION_DISABLE = 0x00001055;
-    // The app type sits in the top byte
-    private static final int WORKLOAD_TYPE_GAME = 2 << 24;
+    // The top byte says the app is installed (0 forgets it), the low bits carry its type
+    private static final int WORKLOAD_TYPE_GAME = 1 << 24 | BoostFramework.WorkloadType.GAME;
 
     private GameEngineUtils() {}
 
