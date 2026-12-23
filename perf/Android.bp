@@ -1,0 +1,14 @@
+// Replaces the stock blob, which only knows the thermal@2.0 HIDL HAL. The
+// spelling is libapengine's.
+cc_library_shared {
+    name: "liblmthermallistner",
+    vendor: true,
+    compile_multilib: "64",
+    srcs: ["ThermalListener.cpp"],
+    shared_libs: ["libbase"],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}
