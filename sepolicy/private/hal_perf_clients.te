@@ -1,0 +1,4 @@
+# BoostFramework in system apps
+hal_client_domain(device_as_webcam, vendor_hal_perf)
+hal_client_domain(devicesettings_app, vendor_hal_perf)
+hal_client_domain(mosey_app, vendor_hal_perf)
