@@ -231,6 +231,8 @@
     <string name="power_profile_gaming">游戏</string>
     <string name="power_profile_performance">性能</string>
     <string name="power_profile_battery_saver">省电</string>
+    <string name="game_engine_title">游戏引擎</string>
+    <string name="game_engine_summary">游戏掉帧时提升性能。手机过热（48 °C）时暂停，降温后继续。</string>
     <string name="perf_mode_title">性能配置已开启</string>
     <string name="perf_mode_notification">手机以全速运行，可能会更热。</string>
     <string name="gaming_mode_title">游戏配置已开启</string>

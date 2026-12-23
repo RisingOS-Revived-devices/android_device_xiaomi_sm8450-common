@@ -231,6 +231,8 @@
     <string name="power_profile_gaming">Игровой</string>
     <string name="power_profile_performance">Производительность</string>
     <string name="power_profile_battery_saver">Экономия заряда</string>
+    <string name="game_engine_title">Игровой движок</string>
+    <string name="game_engine_summary">Повышает производительность, когда в игре падает частота кадров. Останавливается при нагреве телефона (48 °C) и продолжает после остывания.</string>
     <string name="perf_mode_title">Профиль производительности включён</string>
     <string name="perf_mode_notification">Телефон работает на полной скорости и может сильнее нагреваться.</string>
     <string name="gaming_mode_title">Игровой профиль включён</string>

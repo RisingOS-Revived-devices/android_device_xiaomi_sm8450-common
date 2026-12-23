@@ -46,6 +46,7 @@ import org.lineageos.settings.ui.components.ChipGroupCard
 import org.lineageos.settings.ui.components.PillButton
 import org.lineageos.settings.utils.TileUtils
 import org.lineageos.settings.corecontrol.CoreControlUtils
+import org.lineageos.settings.gameengine.GameEngineUtils
 import org.lineageos.settings.gpumanager.GpuManagerUtils
 import org.lineageos.settings.kernelmanager.KernelManagerUtils
 import org.lineageos.settings.ui.components.ApplyResetButtons
@@ -66,6 +67,7 @@ fun PowerProfileScreen(onBack: () -> Unit) {
     DisposableEffect(Unit) { onDispose { manager.cleanup() } }
     var mode by remember { mutableIntStateOf(manager.mode) }
     OnPrefChanged(PowerProfileUtil.PREF_MODE) { mode = manager.mode }
+    var gameEngine by remember { mutableStateOf(GameEngineUtils.isEnabled()) }
     PartsPage(stringResource(R.string.power_profile_title), onBack) {
         item {
             ChipGroupCard(stringResource(R.string.power_profile_mode), stringArrayResource(R.array.power_profile_entries).toList(), mode) {
@@ -74,6 +76,16 @@ fun PowerProfileScreen(onBack: () -> Unit) {
             }
         }
         item { NoteText(stringResource(R.string.power_profile_note)) }
+        item {
+            Group(
+                { shape ->
+                    SwitchRow(shape, stringResource(R.string.game_engine_title), stringResource(R.string.game_engine_summary), gameEngine) {
+                        GameEngineUtils.setEnabled(context, it)
+                        gameEngine = it
+                    }
+                },
+            )
+        }
         item {
             PillButton(
                 text = stringResource(R.string.tile_add),

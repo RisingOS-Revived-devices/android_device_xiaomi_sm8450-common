@@ -231,6 +231,8 @@
     <string name="power_profile_gaming">Juegos</string>
     <string name="power_profile_performance">Rendimiento</string>
     <string name="power_profile_battery_saver">Ahorro de batería</string>
+    <string name="game_engine_title">Motor de juegos</string>
+    <string name="game_engine_summary">Aumenta el rendimiento cuando un juego pierde fotogramas. Se detiene si el teléfono está caliente (48 °C) y sigue cuando se enfría.</string>
     <string name="perf_mode_title">Perfil de rendimiento activado</string>
     <string name="perf_mode_notification">El teléfono funciona a máxima velocidad y puede calentarse más.</string>
     <string name="gaming_mode_title">Perfil de juegos activado</string>

@@ -231,6 +231,8 @@
     <string name="power_profile_gaming">الألعاب</string>
     <string name="power_profile_performance">الأداء</string>
     <string name="power_profile_battery_saver">توفير البطارية</string>
+    <string name="game_engine_title">محرك الألعاب</string>
+    <string name="game_engine_summary">يرفع الأداء عندما تفقد اللعبة إطارات. يتوقف عندما يسخن الهاتف (48 °C) ويكمل بعد أن يبرد.</string>
     <string name="perf_mode_title">ملف الأداء مفعّل</string>
     <string name="perf_mode_notification">يعمل الهاتف بأقصى سرعة وقد ترتفع حرارته.</string>
     <string name="gaming_mode_title">ملف الألعاب مفعّل</string>

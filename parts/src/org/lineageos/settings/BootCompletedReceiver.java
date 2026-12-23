@@ -30,6 +30,7 @@ import androidx.preference.PreferenceManager;
 import org.lineageos.settings.auxcamera.AuxCameraUtils;
 import org.lineageos.settings.charge.ChargeUtils;
 import org.lineageos.settings.display.FpsInfoService;
+import org.lineageos.settings.gameengine.GameEngineUtils;
 import org.lineageos.settings.gpumanager.GpuManagerUtils;
 import org.lineageos.settings.hbm.HbmUtils;
 import org.lineageos.settings.hypercharge.HyperChargeUtils;
@@ -63,6 +64,7 @@ public class BootCompletedReceiver extends BroadcastReceiver {
         restore("HyperCharge", () -> HyperChargeUtils.update(context));
         restore("GPU frequency range", () -> new GpuManagerUtils().fixStoredRange());
         restore("CPU frequency ranges", () -> new KernelManagerUtils().fixStoredRanges());
+        restore("game engine", () -> GameEngineUtils.update(context));
         // Wired boost and the reverse charging limit
         restore("charge service", () -> ChargeUtils.startService(context));
         // MiSound: the persistent process owns the effect and restores its settings

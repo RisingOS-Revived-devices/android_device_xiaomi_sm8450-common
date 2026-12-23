@@ -231,6 +231,8 @@
     <string name="power_profile_gaming">Oyun</string>
     <string name="power_profile_performance">Performans</string>
     <string name="power_profile_battery_saver">Pil tasarrufu</string>
+    <string name="game_engine_title">Oyun motoru</string>
+    <string name="game_engine_summary">Oyunda kare hızı düşünce performansı yükseltir. Telefon ısınınca (48 °C) durur, soğuyunca devam eder.</string>
     <string name="perf_mode_title">Performans profili açık</string>
     <string name="perf_mode_notification">Telefon tam hızda çalışıyor ve daha fazla ısınabilir.</string>
     <string name="gaming_mode_title">Oyun profili açık</string>

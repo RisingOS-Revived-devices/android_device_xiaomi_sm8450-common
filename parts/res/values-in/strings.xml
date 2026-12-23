@@ -231,6 +231,8 @@
     <string name="power_profile_gaming">Gaming</string>
     <string name="power_profile_performance">Performa</string>
     <string name="power_profile_battery_saver">Penghemat baterai</string>
+    <string name="game_engine_title">Mesin game</string>
+    <string name="game_engine_summary">Meningkatkan performa saat game kehilangan frame. Berhenti saat ponsel panas (48 °C) dan lanjut setelah dingin.</string>
     <string name="perf_mode_title">Profil performa aktif</string>
     <string name="perf_mode_notification">Ponsel berjalan dengan kecepatan penuh dan bisa menjadi lebih hangat.</string>
     <string name="gaming_mode_title">Profil gaming aktif</string>

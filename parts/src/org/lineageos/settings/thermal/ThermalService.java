@@ -40,6 +40,7 @@ import android.util.Log;
 
 import androidx.preference.PreferenceManager;
 
+import org.lineageos.settings.gameengine.GameEngineUtils;
 import org.lineageos.settings.hbm.HbmUtils;
 import org.lineageos.settings.powerprofile.PowerProfileUtil;
 import org.lineageos.settings.saturation.SaturationUtils;
@@ -93,6 +94,13 @@ public class ThermalService extends Service {
                     setThermalProfile();
                     break;
             }
+        }
+    };
+
+    private final BroadcastReceiver mPackageReceiver = new BroadcastReceiver() {
+        @Override
+        public void onReceive(Context context, Intent intent) {
+            GameEngineUtils.onPackageAdded(context, intent.getData().getSchemeSpecificPart());
         }
     };
 
@@ -151,6 +159,7 @@ public class ThermalService extends Service {
             // Do nothing
         }
         unregisterReceiver(mIntentReceiver);
+        unregisterReceiver(mPackageReceiver);
         mPrefs.unregisterOnSharedPreferenceChangeListener(mPrefsListener);
         getContentResolver().unregisterContentObserver(mColorModeObserver);
         mHandler.removeCallbacks(mRestoreSaturation);
@@ -163,6 +172,10 @@ public class ThermalService extends Service {
         filter.addAction(Intent.ACTION_SCREEN_OFF);
         filter.addAction(Intent.ACTION_SCREEN_ON);
         this.registerReceiver(mIntentReceiver, filter);
+
+        IntentFilter packageFilter = new IntentFilter(Intent.ACTION_PACKAGE_ADDED);
+        packageFilter.addDataScheme("package");
+        this.registerReceiver(mPackageReceiver, packageFilter);
     }
 
     private void setThermalProfile() {

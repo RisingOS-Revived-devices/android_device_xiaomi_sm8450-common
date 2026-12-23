@@ -233,6 +233,8 @@
     <string name="power_profile_gaming">Gaming</string>
     <string name="power_profile_performance">Performance</string>
     <string name="power_profile_battery_saver">Battery saver</string>
+    <string name="game_engine_title">Game engine</string>
+    <string name="game_engine_summary">Raises performance when a game drops frames. Stops while the phone is hot (48 °C) and goes on once it cools down.</string>
     <string name="perf_mode_title">Performance profile on</string>
     <string name="perf_mode_notification">The phone runs at full speed and may get warmer.</string>
     <string name="gaming_mode_title">Gaming profile on</string>

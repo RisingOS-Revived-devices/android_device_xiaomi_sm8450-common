@@ -231,6 +231,8 @@
     <string name="power_profile_gaming">Chơi game</string>
     <string name="power_profile_performance">Hiệu năng</string>
     <string name="power_profile_battery_saver">Tiết kiệm pin</string>
+    <string name="game_engine_title">Bộ máy trò chơi</string>
+    <string name="game_engine_summary">Tăng hiệu năng khi trò chơi bị tụt khung hình. Dừng khi điện thoại nóng (48 °C) và tiếp tục khi nguội.</string>
     <string name="perf_mode_title">Đã bật cấu hình hiệu năng</string>
     <string name="perf_mode_notification">Điện thoại chạy hết tốc độ và có thể nóng hơn.</string>
     <string name="gaming_mode_title">Đã bật cấu hình chơi game</string>

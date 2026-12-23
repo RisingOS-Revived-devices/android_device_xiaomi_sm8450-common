@@ -231,6 +231,8 @@
     <string name="power_profile_gaming">गेमिंग</string>
     <string name="power_profile_performance">परफ़ॉर्मेंस</string>
     <string name="power_profile_battery_saver">बैटरी सेवर</string>
+    <string name="game_engine_title">गेम इंजन</string>
+    <string name="game_engine_summary">गेम में फ़्रेम गिरने पर परफ़ॉर्मेंस बढ़ाता है। फ़ोन गर्म होने पर (48 °C) रुकता है और ठंडा होने पर फिर चलता है।</string>
     <string name="perf_mode_title">परफ़ॉर्मेंस प्रोफ़ाइल चालू है</string>
     <string name="perf_mode_notification">फ़ोन पूरी रफ़्तार से चल रहा है और ज़्यादा गर्म हो सकता है।</string>
     <string name="gaming_mode_title">गेमिंग प्रोफ़ाइल चालू है</string>
